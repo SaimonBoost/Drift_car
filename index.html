@@ -429,7 +429,7 @@ sixDashNeedle.tri([.004,0,0],[-.066,-.002,0],[.004,.003,0],0xf1f0e5,4,[0,0,-1]);
 // A separate cockpit-facing hood and cabin lining prevent exterior polygons from
 // intersecting the dashboard when viewed from the driver's seat.
 const sixHood=new Builder(),sixInnerRoof=new Builder();
-for(let j=0;j<sixRings.length-1;j++)if(sixSections[j+1][0]>1.025){
+for(let j=0;j<sixRings.length-1;j++)if(sixSections[j][0]>=1.025){
  for(let k=0;k<S;k++){for(let [a,c] of [[j,k],[j+1,k],[j+1,k+1],[j,k],[j+1,k+1],[j,k+1]])sixHood.data.push(...sVert(a,c),...sNormal(a,c),...color(sixPaint),1)}
 }
 sixInnerRoof.quad([-.603,1.400,-.98],[.603,1.400,-.98],[.603,1.400,.49],[-.603,1.400,.49],0xa4a092,0,[0,-1,0]);
